@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-30T07:36+09:00",
+ "generated_at": "2026-11-30T11:37+09:00",
  "cycle_start": "2026-11-15",
  "next_credit": "2026-12-15",
  "credit": 100.0,
  "spent": 36.71,
  "today": 0,
- "per_day": 3.35,
+ "per_day": 3.3,
  "calls": 89,
  "by": [
   {
