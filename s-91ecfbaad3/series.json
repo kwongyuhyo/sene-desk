@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T17:40+09:00",
+ "at": "2026-12-03T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -12,7 +12,9 @@
    "done": 0,
    "next_no": 1,
    "due": true,
-   "chips": []
+   "chips": [
+    "카리나 · 샤넬 기사 · 샤넬 홀리데이 팝업에서 발견한 위시 리스트 기사 · 겨울의 옷을 입은"
+   ]
   },
   {
    "key": "look",
@@ -23,8 +25,11 @@
    "tag": "#SENE그룩얼마",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "지드래곤, EXO · 한지 기사 · 천 년의 종이 ‘한지’, 유네스코 인류무형유산 등재 @glowupma",
+    "카리나 · 샤넬 기사 · 샤넬 홀리데이 팝업에서 발견한 위시 리스트 기사 · 겨울의 옷을 입은"
+   ]
   },
   {
    "key": "mvspot",
@@ -35,8 +40,10 @@
    "tag": "#SENE성지순례",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "AGF 2026 SOOP 버추얼 스트리머 버추얼 스트리머와 미리 즐기는 크리스마스!"
+   ]
   },
   {
    "key": "fave",
@@ -47,8 +54,10 @@
    "tag": "#SENE최애가쓴것",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "지드래곤, EXO · 한지 기사 · 천 년의 종이 ‘한지’, 유네스코 인류무형유산 등재 @glowupma"
+   ]
   },
   {
    "key": "openweek",
@@ -99,6 +108,7 @@
    "next_no": 1,
    "due": false,
    "chips": [
+    "카리나 · 샤넬 기사 · 샤넬 홀리데이 팝업에서 발견한 위시 리스트 기사 · 겨울의 옷을 입은",
     "스트레이 키즈 현진 · 게스 THE WINTER – 2026 POP-UP (현진 미공개 비 (11-23)"
    ]
   },
