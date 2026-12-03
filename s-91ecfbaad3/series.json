@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T11:40+09:00",
+ "at": "2026-12-03T17:40+09:00",
  "items": [
   {
    "key": "moment",
@@ -12,7 +12,9 @@
    "done": 0,
    "next_no": 1,
    "due": true,
-   "chips": []
+   "chips": [
+    "하츠투하츠 · #데패뉴공패 #DFNairportfashion H2H PRINCESSES 공항도 레"
+   ]
   },
   {
    "key": "look",
@@ -25,9 +27,8 @@
    "next_no": 1,
    "due": true,
    "chips": [
-    "권은비, 스트레이 키즈 · 한지 기사 · 천 년의 종이 ‘한지’, 유네스코 인류무형유산 등재 @allureko",
-    "카리나 · 샤넬 기사 · 디올 향수 면세점에서 각인 가능?? 어떻게 하는지 찾아보기 기사 · ",
-    "엔믹스, NMIXX · NMI 기사 · 엔믹스, 발끝부터 힙하게! 같은 듯 다른 시밀러 슈즈룩 일본 출국 "
+    "하츠투하츠 · #데패뉴공패 #DFNairportfashion H2H PRINCESSES 공항도 레",
+    "카리나 · 샤넬 기사 · 성수 샤넬 홀리데이 팝업 생모리츠 설산 예약 방법·포토존·방문 꿀.."
    ]
   },
   {
@@ -39,10 +40,8 @@
    "tag": "#SENE성지순례",
    "done": 0,
    "next_no": 1,
-   "due": true,
-   "chips": [
-    "AGF 2026 일본 애니·웹툰·버추얼 집결…106개사 몰린 AGF, 팬덤 시장 격"
-   ]
+   "due": false,
+   "chips": []
   },
   {
    "key": "fave",
@@ -53,10 +52,8 @@
    "tag": "#SENE최애가쓴것",
    "done": 0,
    "next_no": 1,
-   "due": true,
-   "chips": [
-    "권은비, 스트레이 키즈 · 한지 기사 · 천 년의 종이 ‘한지’, 유네스코 인류무형유산 등재 @allureko"
-   ]
+   "due": false,
+   "chips": []
   },
   {
    "key": "openweek",
@@ -107,6 +104,7 @@
    "next_no": 1,
    "due": false,
    "chips": [
+    "하츠투하츠 · #데패뉴공패 #DFNairportfashion H2H PRINCESSES 공항도 레",
     "스트레이 키즈 현진 · 게스 THE WINTER – 2026 POP-UP (현진 미공개 비 (11-23)"
    ]
   },
