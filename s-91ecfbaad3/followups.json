@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03 07:36 KST",
+ "generated_at": "2026-12-03 10:37 KST",
  "cards": [
   {
    "id": "8fdf4927",
@@ -626,66 +626,6 @@
    "preempt": null,
    "made_at": "2026-12-02T09:37+09:00",
    "expires": "2026-12-05T09:37+09:00"
-  },
-  {
-   "id": "9f080209",
-   "key": "result:오복오봉집:2026-11-18",
-   "kind": "result",
-   "kind_label": "지난 소식 결과",
-   "who": [
-    "오복오봉집"
-   ],
-   "origin": {
-    "head": "오복오봉집 — 11/09 첫 소식",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2I0a2kxM2pxYVVkaWJkOEtMNy1jeS1vT2w1dW5OY1pMcmlockdwdmlrRFFGcnpqMXhCWmUxVEpkMksyUzd6Z1Z1ZjhncklPeTMtTUVLejlpMnF6ZW43aG80VGtlRzk2RWlFWFB5WExBMV9pU2tYa3VVQTVjWGZxSk02OVJkbUtjN0xDUWxB?oc=5",
-    "at": "2026-11-09T00:00+09:00",
-    "mult": null
-   },
-   "evidence": [
-    {
-     "from": "기사",
-     "at": "2026-11-18",
-     "title": "조은음식드림 오복오봉집, 베트남 하노이점 오픈…해외 12호점으로 아세..."
-    }
-   ],
-   "news": [
-    {
-     "title": "부산 창업박람회서 본 27년 창업시장 전망과 뜨는 업종",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=366210",
-     "summary": "한식의 변화, '혼밥부터 회식까지' 한 공간에서 오복오봉집, 지호한방삼계탕, 현풍닭칼국수, 진교동찜닭, 갈매기족발, 더맛있는족발보쌈, 완뚝순두부는 음식은 달라도 한 가지 흐름을 공유한다. 손님이 혼자 올 때와...",
-     "date": "2026-11-16",
-     "kind": "news"
-    },
-    {
-     "title": "조은음식드림 오복오봉집, 베트남 하노이점 오픈…해외 12호점으로 아세...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5084495",
-     "summary": "㈜조은음식드림(대표 안광선)이 운영하는 낙지보쌈 전문 브랜드 오복오봉집이 지난 6일 베트남 하노이에 현지 1호점을 개점했다. 이번 출점은 일본·호주·싱가포르·홍콩·인도네시아·말레이시아에 이어 일곱 번째...",
-     "date": "2026-11-18",
-     "kind": "news"
-    }
-   ],
-   "plans": [
-    {
-     "format": "그 후",
-     "corner": "followup",
-     "title": "오복오봉집, 그 후",
-     "angle": "11/09 첫 소식 이후 하노이 현지 1호점 개점까지, 해외 일곱 번째 나라로 이어진 흐름을 날짜순으로 정리합니다.",
-     "why": "하노이점 소식이 11/18에 나와 첫 소식 뒤의 흐름을 이을 수 있습니다.",
-     "check": "확인: 개점일('지난 6일')의 월과 '해외 12호점' 표기를 보도자료로 대조."
-    },
-    {
-     "format": "현장 정리",
-     "corner": "followup",
-     "title": "오복오봉집 하노이 1호점",
-     "angle": "낙지보쌈 브랜드가 하노이에서 어떤 공간과 메뉴로 문을 열었는지 공식 사진 기준으로 보여줍니다.",
-     "why": "현지 1호점 개점 기사가 11/18에 나와 공간 소식을 붙이기 좋습니다.",
-     "check": "확인: 매장 위치·메뉴·가격, 공식 인스타·보도자료 사진 사용 가능 여부."
-    }
-   ],
-   "score": 5.5,
-   "preempt": null,
-   "made_at": "2026-11-30T08:36+09:00",
-   "expires": "2026-12-03T08:36+09:00"
   }
  ]
 }
