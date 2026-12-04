@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-04T17:40+09:00",
+ "at": "2026-12-05T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -13,7 +13,8 @@
    "next_no": 1,
    "due": true,
    "chips": [
-    "하츠투하츠 · #데패뉴공패 #DFNairportfashion H2H PRINCESSES 공항도 레"
+    "하츠투하츠 · #데패뉴공패 #DFNairportfashion H2H PRINCESSES 공항도 레",
+    "에스파 · 에반 기사 · [공식] '어벤져스: 둠스데이', 사전 예매량 32만장 돌파..12년"
    ]
   },
   {
@@ -75,7 +76,7 @@
    "tag": "#SENE이번주말뭐하지",
    "done": 0,
    "next_no": 1,
-   "due": true,
+   "due": false,
    "chips": []
   },
   {
@@ -87,7 +88,7 @@
    "tag": "#SENE팬의하루코스",
    "done": 0,
    "next_no": 1,
-   "due": false,
+   "due": true,
    "chips": [
     "스트레이 키즈 현진 · 게스 THE WINTER – 2026 POP-UP (현진 미공개 비 (11-23)"
    ]
@@ -104,6 +105,7 @@
    "due": false,
    "chips": [
     "하츠투하츠 · #데패뉴공패 #DFNairportfashion H2H PRINCESSES 공항도 레",
+    "에스파 · 에반 기사 · [공식] '어벤져스: 둠스데이', 사전 예매량 32만장 돌파..12년",
     "스트레이 키즈 현진 · 게스 THE WINTER – 2026 POP-UP (현진 미공개 비 (11-23)"
    ]
   },
