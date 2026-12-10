@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09 22:37 KST",
+ "generated_at": "2026-12-10 11:01 KST",
  "weeks": [],
  "kinds": [],
  "top": [],
@@ -19,7 +19,7 @@
  },
  "note": "결 배수는 주차별 도달 중앙값으로 보정한 값이다. stable=false 는 한 주만 빼도 방향이 바뀌므로 판단 근거로 쓰지 않는다.",
  "runs": {
-  "daily": "2026-12-09 21:01 KST"
+  "daily": "2026-12-09 22:37 KST"
  },
  "feed": {
   "fetched_at": "",
@@ -27,37 +27,32 @@
  },
  "drafts": {
   "days": 28,
-  "drafts": 76,
+  "drafts": 69,
   "posted": 0,
   "posts": 0,
   "rate": 0.0,
   "adopted_mult": null,
   "own_mult": null,
   "lanes": {
-   "클립": {
-    "drafts": 13,
+   "정리": {
+    "drafts": 7,
     "posted": 0,
     "mult": null
    },
    "정보": {
-    "drafts": 55,
+    "drafts": 50,
     "posted": 0,
     "mult": null
    },
-   "정리": {
-    "drafts": 8,
+   "클립": {
+    "drafts": 12,
     "posted": 0,
     "mult": null
    }
   },
   "corners": {
    "news": {
-    "drafts": 55,
-    "posted": 0,
-    "mult": null
-   },
-   "dissect": {
-    "drafts": 2,
+    "drafts": 49,
     "posted": 0,
     "mult": null
    },
@@ -78,6 +73,11 @@
    },
    "scene": {
     "drafts": 5,
+    "posted": 0,
+    "mult": null
+   },
+   "dissect": {
+    "drafts": 1,
     "posted": 0,
     "mult": null
    },
