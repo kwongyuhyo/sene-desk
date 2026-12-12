@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T17:40+09:00",
+ "at": "2026-12-13T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -83,7 +83,7 @@
    "tag": "#SENE팬의하루코스",
    "done": 0,
    "next_no": 1,
-   "due": true,
+   "due": false,
    "chips": []
   },
   {
@@ -95,7 +95,7 @@
    "tag": "#SENE한주의현장",
    "done": 0,
    "next_no": 1,
-   "due": false,
+   "due": true,
    "chips": []
   },
   {
