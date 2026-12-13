@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T17:40+09:00",
+ "at": "2026-12-14T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -59,7 +59,7 @@
    "tag": "#SENE이번주오픈예정",
    "done": 0,
    "next_no": 1,
-   "due": false,
+   "due": true,
    "chips": []
   },
   {
@@ -95,7 +95,7 @@
    "tag": "#SENE한주의현장",
    "done": 0,
    "next_no": 1,
-   "due": true,
+   "due": false,
    "chips": []
   },
   {
