@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-14T17:40+09:00",
+ "at": "2026-12-15T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -12,7 +12,9 @@
    "done": 0,
    "next_no": 1,
    "due": true,
-   "chips": []
+   "chips": [
+    "코르티스, 빅뱅 · 코르티스 기사 · 빅뱅·둘리, 코르티스·뽀로로…캐릭터 협업 확산 기사 · [영상] "
+   ]
   },
   {
    "key": "look",
@@ -23,8 +25,10 @@
    "tag": "#SENE그룩얼마",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "코르티스, 빅뱅 · 코르티스 기사 · 빅뱅·둘리, 코르티스·뽀로로…캐릭터 협업 확산 기사 · [영상] "
+   ]
   },
   {
    "key": "mvspot",
@@ -59,7 +63,7 @@
    "tag": "#SENE이번주오픈예정",
    "done": 0,
    "next_no": 1,
-   "due": true,
+   "due": false,
    "chips": []
   },
   {
@@ -96,7 +100,9 @@
    "done": 0,
    "next_no": 1,
    "due": false,
-   "chips": []
+   "chips": [
+    "코르티스, 빅뱅 · 코르티스 기사 · 빅뱅·둘리, 코르티스·뽀로로…캐릭터 협업 확산 기사 · [영상] "
+   ]
   },
   {
    "key": "bdaymap",
@@ -107,7 +113,7 @@
    "tag": "#SENE이달의생일카페팝업지도",
    "done": 0,
    "next_no": 1,
-   "due": false,
+   "due": true,
    "chips": []
   },
   {
