@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T17:40+09:00",
+ "at": "2026-12-16T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -107,7 +107,7 @@
    "tag": "#SENE이달의생일카페팝업지도",
    "done": 0,
    "next_no": 1,
-   "due": true,
+   "due": false,
    "chips": []
   },
   {
@@ -119,8 +119,10 @@
    "tag": "#SENE콘서트가는날",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "DAY6 · 2026 DAY6 Special Concert 'The Present' · 선 (12-18)"
+   ]
   }
  ]
 }
