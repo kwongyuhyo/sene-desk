@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T11:40+09:00",
+ "at": "2026-12-16T17:40+09:00",
  "items": [
   {
    "key": "moment",
@@ -47,8 +47,10 @@
    "tag": "#SENE최애가쓴것",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "BTS · 홍대 기사 · IPX, 'BT21' 탄생 10주년 기념 팝업 '10th Annive"
+   ]
   },
   {
    "key": "openweek",
