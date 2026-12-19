@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-19T17:40+09:00",
+ "at": "2026-12-20T08:20+09:00",
  "items": [
   {
    "key": "moment",
@@ -23,8 +23,10 @@
    "tag": "#SENE그룩얼마",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "스키즈, NCT · 카이 기사 · 5년 만의 신작 ‘창’으로 돌아오는 신카이 마코토 감독 기사 · 스키"
+   ]
   },
   {
    "key": "mvspot",
@@ -83,7 +85,7 @@
    "tag": "#SENE팬의하루코스",
    "done": 0,
    "next_no": 1,
-   "due": true,
+   "due": false,
    "chips": []
   },
   {
@@ -95,7 +97,7 @@
    "tag": "#SENE한주의현장",
    "done": 0,
    "next_no": 1,
-   "due": false,
+   "due": true,
    "chips": []
   },
   {
