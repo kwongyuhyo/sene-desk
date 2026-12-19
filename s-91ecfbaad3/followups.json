@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19 15:36 KST",
+ "generated_at": "2026-12-19 16:36 KST",
  "cards": [
   {
    "id": "98b5fb7d",
@@ -189,81 +189,6 @@
    "preempt": null,
    "made_at": "2026-12-19T09:36+09:00",
    "expires": "2026-12-22T09:36+09:00"
-  },
-  {
-   "id": "ae1262d9",
-   "key": "closing:흰동백:2026-12-17",
-   "kind": "closing",
-   "kind_label": "종료 임박",
-   "who": [
-    "흰동백"
-   ],
-   "origin": {
-    "head": "흰동백 · 2026-12-16~2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hbWdGbXhuUFlPUFFxcWFFVjlLa3gtZGdKV2tWLVo3dXFxSloySXR0WXc1dTR6MnJzczJrT19MaWJHWHFzUUVWNHZ2dEJhTDhxeDluQm1mbVI2V09LT2RvbElfMkR4WU15NC1IZA?oc=5",
-    "at": "2026-12-16",
-    "mult": null
-   },
-   "evidence": [
-    {
-     "from": "뉴스탭",
-     "at": "2026-12-17",
-     "title": "1일 뒤 종료 · "
-    }
-   ],
-   "news": [
-    {
-     "title": "오히어, 송강과 함께한 압구정 첫 단독 팝업",
-     "link": "http://www.ktnews.com/news/articleView.html?idxno=150964",
-     "summary": "팝업 공간은 오히어의 시그니처 원료인 흰동백을 모티브로 연출했다. 오히어는 남해의 섬에서 자란 흰동백에 독자적인 피부 과학 기술을 접목한 브라이트닝 스킨케어 브랜드로 자연 유래 원료의 유효 성분과 더마 성분을...",
-     "date": "2026-12-16",
-     "kind": "news"
-    },
-    {
-     "title": "송강, '동백 왕자' 비주얼 눈길...오히어 팝업 방문",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790165",
-     "summary": "특히 오히어의 시그니처 원료인 흰동백을 모티브로 연출한 공간과 송강의 맑고 세련된 이미지가 어우러져 한 편의 화보를 연상케 했다. 오히어는 남해 청정 고도에서 자란 흰동백에 독자적인 피부 과학 기술을 접목한...",
-     "date": "2026-12-16",
-     "kind": "news"
-    },
-    {
-     "title": "[영상] 송강, 흰동백처럼 맑은 비주얼…화이트 슈트로 완성한 청량미",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026121210243362102d6fc79969_7",
-     "summary": "매치한 올 화이트 스타일링으로 세련되고 부드러운 매력을 뽐냈다. 특히 대형 흰동백 오브제를 배경으로 훈훈한 미소와 사랑스러운 손하트 포즈를 선보이며 특유의 맑고 청량한 비주얼을 자랑했다. 최수영 더파워 기자",
-     "date": "2026-12-12",
-     "kind": "news"
-    }
-   ],
-   "plans": [
-    {
-     "format": "종료 임박 정리",
-     "corner": "followup",
-     "title": "오히어 흰동백 팝업, 마지막 날",
-     "angle": "12월 16~17일 압구정 오히어 첫 단독 팝업을 마지막 날 동선으로 기간·장소·입장 방법·현장 대기까지 정리합니다.",
-     "why": "팝업이 17일에 끝나 지금이 마지막 방문 기회입니다.",
-     "check": "확인: 정확한 주소·운영시간, 예약 여부, 현장 대기 상황"
-    },
-    {
-     "format": "현장 정리",
-     "corner": "followup",
-     "title": "흰동백으로 꾸민 오히어 공간",
-     "angle": "시그니처 원료 흰동백을 모티브로 연출한 팝업 공간이 어떻게 생겼는지 공식 사진 기준으로 정리합니다.",
-     "why": "종료 하루 전이라 공간을 기록으로 남길 마지막 시점입니다.",
-     "check": "확인: 공식 인스타·보도자료 사진 사용 가능 여부, 현장 판매 품목"
-    },
-    {
-     "format": "그 후",
-     "corner": "followup",
-     "title": "오히어 팝업 그 뒤",
-     "angle": "압구정 첫 단독 팝업이 끝난 뒤 연장·재오픈·후속 소식이 있었는지 날짜순으로 정리합니다.",
-     "why": "17일 종료 뒤 후속 여부가 가장 궁금해지는 시점입니다.",
-     "check": "확인: 연장·후속 팝업 공식 공지가 실제로 나왔는지"
-    }
-   ],
-   "score": 7.0,
-   "preempt": null,
-   "made_at": "2026-12-16T15:37+09:00",
-   "expires": "2026-12-19T15:37+09:00"
   },
   {
    "id": "ede18f22",
