@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25 01:36 KST",
+ "generated_at": "2026-12-25 07:36 KST",
  "cards": [
   {
    "id": "4f27cbec",
@@ -256,67 +256,6 @@
    "preempt": null,
    "made_at": "2026-12-24T00:36+09:00",
    "expires": "2026-12-27T00:36+09:00"
-  },
-  {
-   "id": "a0e8811c",
-   "key": "closing:Seoul Glow Society:2026-12-24",
-   "kind": "closing",
-   "kind_label": "종료 임박",
-   "who": [
-    "Seoul Glow Society"
-   ],
-   "origin": {
-    "head": "Seoul Glow Society · 2026-12-23~2026-12-24",
-    "url": "https://blog.naver.com/xien201/224525742047",
-    "at": "2026-12-23",
-    "mult": null
-   },
-   "evidence": [
-    {
-     "from": "네이버 블로그",
-     "at": "2026-12-24",
-     "title": "2일 뒤 종료 · "
-    }
-   ],
-   "news": [
-    {
-     "title": "\"아이돌 공연·팬사인회에 크리스마스 기프트 이벤트까지\"… 연말 성수...",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=92918",
-     "summary": "유얼 케이니가 운영하는 서울 글로우 소사이어티(Seoul Glow Society)가 오는 12월 23일부터 24일까지 이틀간 서울 성동구 성수동 S팩토리 D동에서 '2026 서울 글로우 소사이어티 크리스마스 홀리데이 마켓(SEOUL GLOW SOCIETY...",
-     "date": "2026-12-01",
-     "kind": "news"
-    }
-   ],
-   "plans": [
-    {
-     "format": "종료 임박 정리",
-     "corner": "followup",
-     "title": "글로우 마켓, 이틀뿐입니다",
-     "angle": "12월 23~24일 성수 S팩토리 D동 크리스마스 홀리데이 마켓을 마지막 날 동선으로 정리합니다.",
-     "why": "행사가 이틀뿐이라 24일이 곧 마지막 날입니다.",
-     "check": "확인: 운영 시간·입장 방법·현장 대기, 공연·팬사인회 일정"
-    },
-    {
-     "format": "현장 정리",
-     "corner": "followup",
-     "title": "S팩토리 D동 홀리데이 마켓",
-     "angle": "공식 사진과 보도자료 기준으로 마켓 공간 구성, 판매 품목, 크리스마스 기프트 이벤트를 정리합니다.",
-     "why": "종료 전에 갈지 말지 정할 정보가 필요한 시점입니다.",
-     "check": "확인: 공식 인스타 사진 사용 가능 여부, 입점 브랜드 목록"
-    },
-    {
-     "format": "정리형 모음",
-     "corner": "followup",
-     "title": "성수 연말 마켓, 이번 주",
-     "angle": "글로우 마켓과 같은 주에 열리는 성수동 연말 팝업·마켓을 기간·장소·가격으로 한 편에 묶습니다.",
-     "why": "같은 주에 겹치는 성수 소식을 한 번에 보여줄 수 있습니다.",
-     "check": "확인: 같은 주 성수 연말 팝업 목록과 각각의 기간·장소·가격"
-    }
-   ],
-   "score": 7.0,
-   "preempt": null,
-   "made_at": "2026-12-22T07:36+09:00",
-   "expires": "2026-12-25T07:36+09:00"
   },
   {
    "id": "88e31039",
