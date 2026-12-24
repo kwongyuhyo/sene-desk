@@ -1,74 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24 09:37 KST",
+ "generated_at": "2026-12-24 10:37 KST",
  "cards": [
-  {
-   "id": "bff8d206",
-   "key": "closing:넥슨뮤지엄:2026-12-24",
-   "kind": "closing",
-   "kind_label": "종료 임박",
-   "who": [
-    "넥슨뮤지엄"
-   ],
-   "origin": {
-    "head": "넥슨뮤지엄 · 2026-12-21~2026-12-24",
-    "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160364",
-    "at": "2026-12-21",
-    "mult": null
-   },
-   "evidence": [
-    {
-     "from": "koreaittimes.com",
-     "at": "2026-12-24",
-     "title": "3일 뒤 종료 · "
-    }
-   ],
-   "news": [
-    {
-     "title": "넥슨뮤지엄, 연말 맞아 크리스마스 행사",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01928646645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "summary": "넥슨뮤지엄이 크리스마스를 맞아 12월 24일부터 27일까지 나흘간 시즌 이벤트 ‘크리스마스 N 넥슨뮤지엄’을 연다. 넥슨뮤지엄에 설치된 크리스마스 트리 (사진=넥슨) 크리스마스 연휴에 캐릭터 코스프레를 하고 제주...",
-     "date": "2026-12-21",
-     "kind": "news"
-    },
-    {
-     "title": "넥슨뮤지엄, 연말 맞이 '크리스마스 N 넥슨뮤지엄' 개최",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945616",
-     "summary": "ⓒ넥슨  넥슨뮤지엄은 크리스마스를 맞아 시즌 이벤트 '크리스마스 N 넥슨뮤지엄'을 연다고 21일 밝혔다. 이벤트는 오는 24일부터 27일까지 나흘간 진행한다. 이번 이벤트는 연말 제주를 찾는 여행객과 지역 관람객들이...",
-     "date": "2026-12-21",
-     "kind": "news"
-    },
-    {
-     "title": "넥슨뮤지엄, 연말 이벤트 '크리스마스 N 넥슨뮤지엄' 진행",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437427",
-     "summary": "넥슨뮤지엄은 오는 24일부터 27일까지 시즌 이벤트 '크리스마스 N 넥슨뮤지엄'을 진행한다고 21일 밝혔다. 사진=넥슨 제공 넥슨뮤지엄이 전시 콘텐츠를 새로 추가하고 연말 제주 여행객과 지역 관람객을 위한...",
-     "date": "2026-12-21",
-     "kind": "news"
-    }
-   ],
-   "plans": [
-    {
-     "format": "종료 임박 정리",
-     "corner": "followup",
-     "title": "넥슨뮤지엄 크리스마스, 27일까지",
-     "angle": "12월 24~27일 나흘간 열리는 제주 넥슨뮤지엄 시즌 이벤트를 마지막 주말 동선으로 정리합니다.",
-     "why": "행사가 27일에 끝나, 24일 기준 종료까지 사흘 남았습니다.",
-     "check": "소식일(12/21~24)과 행사일(12/24~27) 구분, 요금·운영시간·현장 대기"
-    },
-    {
-     "format": "현장 정리",
-     "corner": "followup",
-     "title": "넥슨뮤지엄의 크리스마스 풍경",
-     "angle": "공식 사진 기준으로 크리스마스 트리가 놓인 공간과 새로 추가된 전시 콘텐츠를 보여드립니다.",
-     "why": "시즌 이벤트가 27일에 끝나 이 풍경도 곧 바뀝니다.",
-     "check": "새 전시 콘텐츠의 구체 내용, 넥슨 제공 사진의 사용 범위"
-    }
-   ],
-   "score": 8.0,
-   "preempt": null,
-   "made_at": "2026-12-21T10:37+09:00",
-   "expires": "2026-12-24T10:37+09:00"
-  },
   {
    "id": "4f27cbec",
    "key": "closing:차지(CHAGEE):2026-12-25",
