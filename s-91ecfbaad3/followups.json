@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25 10:36 KST",
+ "generated_at": "2026-12-25 11:36 KST",
  "cards": [
   {
    "id": "4f27cbec",
@@ -602,6 +602,148 @@
    "preempt": null,
    "made_at": "2026-12-25T08:36+09:00",
    "expires": "2026-12-28T08:36+09:00"
+  },
+  {
+   "id": "025e66e0",
+   "key": "result:케데헌:2026-12-20",
+   "kind": "result",
+   "kind_label": "지난 소식 결과",
+   "who": [
+    "케데헌"
+   ],
+   "origin": {
+    "head": "케데헌 — 12/04 첫 소식",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41cGdjbDVaaDhfVUFhd3loTURJaEFkbVpIX3h6d25SMXJRbmhsNktLcjZEZDBqdzVQUDJtSS1iUW91NS12RFdyZ0dYaVhBMzhNS1lhSUdzcHM0dEhWRjJEbllFeGdqV2FYbXFrRWNCUHJOUW9P0gF0QVVfeXFMTjVwZ2NsNVpoOF9VQWF3eWhNREloQWRtWkhfeHp3blIxclFuaGw2S0tyNkRkMGp3NVBQMm1JLWJRb3U1LXZEV3JnR1hpWEEzOE1LWWFJR3NwczR0SFZGMkRuWUV4Z2pXYVhtcWtFY0JQck5Rb08?oc=5",
+    "at": "2026-12-04T00:00+09:00",
+    "mult": null
+   },
+   "evidence": [
+    {
+     "from": "기사",
+     "at": "2026-12-20",
+     "title": "‘케데헌’ 매기 강은 왜 국민박 아닌 국중박 찾았을까[최수문의 문화수..."
+    }
+   ],
+   "news": [
+    {
+     "title": "넷플릭스, '케데헌' 발판삼아 라이선싱 시장 공략에 베팅",
+     "link": "https://www.yna.co.kr/view/AKR20261224040100009?input=1195m",
+     "summary": "(이하 케데헌)의 성공을 발판 삼아 소비자 상품 시장 공략을 강화한다고 블룸버그 통신이 23일(현지시간) 보도했다. 보도에 따르면 넷플릭스는 루미 인형, 더피 타이거 레고, 헌트릭스 응원봉 등 '케데헌' 관련 상품에...",
+     "date": "2026-12-24",
+     "kind": "news"
+    },
+    {
+     "title": "‘케데헌’ 매기 강은 왜 국민박 아닌 국중박 찾았을까[최수문의 문화수...",
+     "link": "https://www.sedaily.com/article/20128836?ref=naver",
+     "summary": "그가 예를 든 것은 넷플릭스의 ‘케이팝 데몬 헌터스(케데헌)’를 만든 매기 강 감독이 케데헌의 글로벌 흥행 직후인 지난해 8월 21일 국립중앙박물관을 직접 방문해 유홍준 당시 관장을 만나고 또 이것이...",
+     "date": "2026-12-20",
+     "kind": "news"
+    },
+    {
+     "title": "케데헌 다음은 붉은사막…외신이 주목한 펄어비스 저력",
+     "link": "https://www.fntimes.com/html/view.php?ud=2026122110182851217492587736_18",
+     "summary": "음악을 제외한 전체 한국 콘텐츠 중에서도 ‘케이팝 데몬 헌터스(이하 케데헌)’에 이어 2위를 차지하며 K... 붉은사막은 올해 음악 분야를 제외한 한국 콘텐츠 중 넷플릭스 애니메이션 케데헌에 이어 두 번째로 많이...",
+     "date": "2026-12-21",
+     "kind": "news"
+    }
+   ],
+   "plans": [
+    {
+     "format": "그 후",
+     "corner": "followup",
+     "title": "케데헌, 12월 이후 지금",
+     "angle": "12/04 첫 소식 뒤 국립중앙박물관 이야기(12/20)와 넷플릭스 상품 확대 보도(12/24)를 날짜순으로 정리합니다.",
+     "why": "첫 소식 3주 뒤 상품 사업 확대 보도가 나와 후속이 붙었습니다.",
+     "check": "확인: 박물관 방문일(기사상 지난해 8월 21일)과 상품별 실제 출시 여부"
+    },
+    {
+     "format": "정리형 모음",
+     "corner": "followup",
+     "title": "케데헌 상품, 나온 것과 올 것",
+     "angle": "루미 인형·더피 타이거 레고·헌트릭스 응원봉을 출시일·가격·판매처 칸으로 나눠 공식 발표 기준만 담습니다.",
+     "why": "넷플릭스가 소비자 상품 시장 공략을 강화한다는 보도가 나왔습니다.",
+     "check": "확인: 상품별 출시일·가격·판매처, 국내 판매 여부(공식 채널 기준)"
+    },
+    {
+     "format": "현장 정리",
+     "corner": "followup",
+     "title": "매기 강이 찾은 국중박",
+     "angle": "케데헌 감독이 방문한 국립중앙박물관이 어떤 공간이고 무엇을 파는지 공식 사진 기준으로 정리합니다.",
+     "why": "12/20 감독의 박물관 방문 배경을 다룬 칼럼이 나와 관심이 붙었습니다.",
+     "check": "확인: 박물관 공식 사진 사용 가능 여부, 케데헌 관련 전시·상품 유무"
+    }
+   ],
+   "score": 5.5,
+   "preempt": null,
+   "made_at": "2026-12-25T11:36+09:00",
+   "expires": "2026-12-28T11:36+09:00"
+  },
+  {
+   "id": "9b6cc03b",
+   "key": "result:김남일:2026-12-17",
+   "kind": "result",
+   "kind_label": "지난 소식 결과",
+   "who": [
+    "김남일"
+   ],
+   "origin": {
+    "head": "김남일 — 12/04 첫 소식",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mOVp6LWljUUVYTkVGeXUzcFNRWkdNcVY0NVd1ejl4aTZuYmZjNDFBaHIzSGdET2ZUV0tCeUNpa1Awblg3SnJvcGhQeGJBVXRyeFNN?oc=5",
+    "at": "2026-12-04T00:00+09:00",
+    "mult": null
+   },
+   "evidence": [
+    {
+     "from": "기사",
+     "at": "2026-12-17",
+     "title": "경북 관광, 중국 시장으로…현지 여행업계 협력 확대"
+    }
+   ],
+   "news": [
+    {
+     "title": "아서라, 재벌 걱정은 세상 가장 쓸데없는 일이다 [아침햇발]",
+     "link": "https://www.hani.co.kr/arti/opinion/column/1293558.html",
+     "summary": "김남일｜경제산업부 기자 서울 여의도 국회의사당 지척에 높이 245m가 넘는 전국경제인연합회(전경련, 현 한국경제인협회) 새 빌딩이 들어선 것은 2013년 말이다. 박정희 정권 마지막 해인 1979년 전경련 회장이던 정주영...",
+     "date": "2026-12-24",
+     "kind": "news"
+    },
+    {
+     "title": "‘관광기업과 함께한 5년, 새로운 도약 다짐’...경북관광기업지원센터...",
+     "link": "https://www.kbsm.net/news/view.php?idx=547351",
+     "summary": "경상북도문화관광공사(사장 김남일)는 18일 도내 관광기업과 유관기관 관계자 100여 명이 참석한 가운데 '2026... 또 공사와 김남일 사장의 2년 연속 ESG경영대상 수상을 기념하고 공사의 ESG 경영 가치를 지역 관광기업으로...",
+     "date": "2026-12-23",
+     "kind": "news"
+    },
+    {
+     "title": "경북 관광, 중국 시장으로…현지 여행업계 협력 확대",
+     "link": "http://www.inews24.com/view/2038383",
+     "summary": "김남일 경북문화관광공사 사장은 “중국은 전체 방한관광객의 30% 이상을 차지하는 최대 인바운드 관광시장으로, 중국인 단체관광객 대상 무비자 입국 제도가 2027년 말까지 연장됨에 따라 지역관광 활성화에도 새로운...",
+     "date": "2026-12-17",
+     "kind": "news"
+    }
+   ],
+   "plans": [
+    {
+     "format": "그 후",
+     "corner": "followup",
+     "title": "김남일 첫 소식 뒤 3주",
+     "angle": "12/04 첫 소식 이후 12/17 중국 시장 협력 확대, 18일 관광기업 행사, 12/23 보도까지 날짜순으로 잇는다.",
+     "why": "첫 소식 뒤 새 기사 둘이 붙어 흐름을 한 번 정리할 때다.",
+     "check": "12/04 첫 소식 내용, 12/24 칼럼 필자와 동명이인인지 확인."
+    },
+    {
+     "format": "정리형 모음",
+     "corner": "followup",
+     "title": "경북 관광, 같은 주 소식 둘",
+     "angle": "12/17 중국 시장 협력 확대와 18일 관광기업 행사를 대상·기간·장소 순으로 한 편에 묶는다.",
+     "why": "두 소식이 같은 주에 나와 한 번에 보기 좋다.",
+     "check": "행사 장소, 무비자 연장 기간 원문, 공식 사진 확보 여부."
+    }
+   ],
+   "score": 5.5,
+   "preempt": null,
+   "made_at": "2026-12-25T11:36+09:00",
+   "expires": "2026-12-28T11:36+09:00"
   }
  ]
 }
