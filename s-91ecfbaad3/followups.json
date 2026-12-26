@@ -1,74 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26 22:36 KST",
+ "generated_at": "2026-12-27 00:36 KST",
  "cards": [
-  {
-   "id": "4d952ed5",
-   "key": "closing:리센느:2026-12-27",
-   "kind": "closing",
-   "kind_label": "종료 임박",
-   "who": [
-    "리센느"
-   ],
-   "origin": {
-    "head": "리센느 · 2026-12-18~2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN1VtUXNYSVlxWGgtNzg5N2phaGZoV2Z0UHdjWTFtMUNwUHc2MmxOUW85bXhLaHk2V2lnZ05DcVRZeUIwN3ZuZzllN1lleTdoT0RKTWJPeUlEYnFJcEtKbG5hTWxxWFFheW5aVmlPc9IBb0FVX3lxTFBGN1VtUXNYSVlxWGgtNzg5N2phaGZoV2Z0UHdjWTFtMUNwUHc2MmxOUW85bXhLaHk2V2lnZ05DcVRZeUIwN3ZuZzllN1lleTdoT0RKTWJPeUlEYnFJcEtKbG5hTWxxWFFheW5aVmlPcw?oc=5",
-    "at": "2026-12-18",
-    "mult": null
-   },
-   "evidence": [
-    {
-     "from": "한스경제",
-     "at": "2026-12-27",
-     "title": "3일 뒤 종료 · "
-    }
-   ],
-   "news": [
-    {
-     "title": "'딸 특혜 논란' 이지혜, 리센느와 연말 특별 무대 안 선다",
-     "link": "https://www.hankyung.com/article/202612224221H",
-     "summary": "함께 리센느와 무대를 만들어보자는 제안을 받았다&quot;고 했다. 이어 &quot;댓글과 기사를 통해 연예인 특혜로... 두 사람은 걸그룹 리센느와 함께 SBS 연예대상에서 '프리티걸' 무대를 선보일 예정이었다. 방송 이후 온라인에서는...",
-     "date": "2026-12-22",
-     "kind": "news"
-    },
-    {
-     "title": "'연예인 자녀 특혜' 논란에 이지혜, \"리센느와 무대 안 하기로\" [앵커리...",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612231420578352",
-     "summary": "이지혜 씨와 딸 태리 양이 유명 댄서 부부의 댄스 학원에 방문한 모습을 보고 계신데, 이지혜 씨 모녀가 연말 SBS 연예대상에 특별 이벤트로 걸그룹 '리센느'와 함께 무대를 꾸민다는 소식이 알려지며 논란이 된 겁니다....",
-     "date": "2026-12-23",
-     "kind": "news"
-    },
-    {
-     "title": "리센느 \"거제 야호\"가 이렇게 돌아올 줄이야",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296067&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "summary": "걸그룹 리센느(RESCENE)의 짧은 외침, &quot;거제 야호!&quot; 온라인을 타고 번진 이 한마디가 거제를 사람들의 기억... 봄날 &quot;거제 야호&quot;를 외쳤던 리센느와 팬덤이 그랬고, 흥남철수를 기억하는 이들이 그랬다. 76년 전 그 배를 타고...",
-     "date": "2026-12-23",
-     "kind": "news"
-    }
-   ],
-   "plans": [
-    {
-     "format": "종료 임박 정리",
-     "corner": "followup",
-     "title": "리센느, 마지막 주말 동선",
-     "angle": "12월 18~27일 진행한 리센느 소식을 마지막 주말 동선으로, 장소·입장 방법·현장 대기까지 정리합니다.",
-     "why": "종료일이 코앞이라 이번 주말이 사실상 마지막 기회입니다.",
-     "check": "확인: 종료일(12/27 표기 vs 기사 '3일 뒤 종료')·장소·입장 방법·대기"
-    },
-    {
-     "format": "그 후",
-     "corner": "followup",
-     "title": "거제 야호, 그 뒤",
-     "angle": "리센느의 '거제 야호' 한마디가 번진 뒤 거제에서 무엇이 달라졌는지 날짜순으로 정리합니다.",
-     "why": "12월 23일 기사가 '거제 야호'를 다시 다뤄 지금 다시 언급됩니다.",
-     "check": "확인: 봄 이후 거제의 방문·행사 변화는 자료에 없어 공식 확인 필요"
-    }
-   ],
-   "score": 8.0,
-   "preempt": null,
-   "made_at": "2026-12-24T00:36+09:00",
-   "expires": "2026-12-27T00:36+09:00"
-  },
   {
    "id": "9714ae06",
    "key": "closing:리센느 향수 팝업:2026-12-27",
@@ -204,51 +137,6 @@
    "preempt": null,
    "made_at": "2026-12-26T22:36+09:00",
    "expires": "2026-12-29T22:36+09:00"
-  },
-  {
-   "id": "4587d38c",
-   "key": "closing:디아스 X 리센느 팝업:2026-12-27",
-   "kind": "closing",
-   "kind_label": "종료 임박",
-   "who": [
-    "디아스 X 리센느 팝업"
-   ],
-   "origin": {
-    "head": "디아스 X 리센느 팝업 · 2026-12-17~2026-12-27",
-    "url": "https://popply.co.kr/popup/7002",
-    "at": "2026-12-17",
-    "mult": null
-   },
-   "evidence": [
-    {
-     "from": "팝플리",
-     "at": "2026-12-27",
-     "title": "3일 뒤 종료 · 서울 성동구 연무장길 73"
-    }
-   ],
-   "news": [],
-   "plans": [
-    {
-     "format": "종료 임박 정리",
-     "corner": "followup",
-     "title": "디아스 X 리센느, 마지막 주말",
-     "angle": "12월 17일~27일 성동구 연무장길 73 팝업을 마지막 주말 동선으로, 기간·장소·입장 방법·현장 대기까지 정리합니다.",
-     "why": "팝플리 기준 종료 3일 전이며, 12월 27일이 마지막 날입니다.",
-     "check": "확인: 입장 방법(예약·현장 대기), 운영 시간, 마지막 날 마감 시각"
-    },
-    {
-     "format": "현장 정리",
-     "corner": "followup",
-     "title": "디아스 X 리센느 팝업 공간",
-     "angle": "연무장길 73 팝업이 어떻게 꾸며졌고 무엇을 파는지 공식 사진·보도자료 기준으로 정리합니다.",
-     "why": "종료를 앞두고 방문을 정할 수 있게 공간 정보를 먼저 보여드립니다.",
-     "check": "확인: 공식 인스타·보도자료의 공간 사진, 판매 품목, 가격 공개 여부"
-    }
-   ],
-   "score": 7.4,
-   "preempt": null,
-   "made_at": "2026-12-24T00:36+09:00",
-   "expires": "2026-12-27T00:36+09:00"
   },
   {
    "id": "88e31039",
@@ -745,6 +633,73 @@
    "preempt": null,
    "made_at": "2026-12-25T11:36+09:00",
    "expires": "2026-12-28T11:36+09:00"
+  },
+  {
+   "id": "b0ceb4a3",
+   "key": "result:헬로키티:2026-12-23",
+   "kind": "result",
+   "kind_label": "지난 소식 결과",
+   "who": [
+    "헬로키티"
+   ],
+   "origin": {
+    "head": "헬로키티 — 12/06 첫 소식",
+    "url": "https://blog.naver.com/seoeun56/224505602634",
+    "at": "2026-12-06T00:00+09:00",
+    "mult": null
+   },
+   "evidence": [
+    {
+     "from": "기사",
+     "at": "2026-12-23",
+     "title": "1만원대 헬로키티 케이크 인기…세븐일레븐, 2만5000개 완판"
+    }
+   ],
+   "news": [
+    {
+     "title": "세븐일레븐, 헬로키티 크리스마스 케이크 현장 판매…소용량 수요 공략",
+     "link": "https://www.news1.kr/industry/distribution/6395891",
+     "summary": "세븐일레븐은 크리스마스를 맞아 글로벌 캐릭터 헬로키티와 협업한 소용량 프리미엄 케이크의 오프라인 판매에 돌입한다고 23일 밝혔다. 지난달 하순 모바일 애플리케이션(앱) '세븐앱'을 통해 진행한 사전예약에서 준비...",
+     "date": "2026-12-23",
+     "kind": "news"
+    },
+    {
+     "title": "1만원대 헬로키티 케이크 인기…세븐일레븐, 2만5000개 완판",
+     "link": "https://www.newsis.com/view/NISX20261223_0003920361",
+     "summary": "크리스마스 케이크 가격이 고공행진하는 가운데 세븐일레븐이 선보인 1만원대 헬로키티 케이크가 젊은 소비자들의 호응을 얻고 있다. 사전예약 물량이 모두 소진되면서 세븐일레븐은 본격적인 오프라인 판매에...",
+     "date": "2026-12-23",
+     "kind": "news"
+    },
+    {
+     "title": "라부부·먼작귀 돌풍에 깜짝…헬로키티 살린 산리오 손자 승부수",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03289846645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "summary": "헬로키티로 널리 알려진 일본 캐릭터 기업 산리오의 부활을 이끈 창업주의 손자가 이번에는 영화와 게임 사업에 승부수를 던졌다. 캐릭터 사용료를 받는 기존 사업에서 벗어나 직접 콘텐츠를 제작하는 글로벌 종합...",
+     "date": "2026-12-24",
+     "kind": "news"
+    }
+   ],
+   "plans": [
+    {
+     "format": "그 후",
+     "corner": "followup",
+     "title": "헬로키티 케이크, 완판 그 후",
+     "angle": "12/06 첫 소식, 지난달 하순 세븐앱 사전예약, 2만5000개 완판, 12/23 현장 판매까지 날짜순으로 이어 붙입니다.",
+     "why": "사전예약 완판 직후 오프라인 판매가 막 시작된 시점입니다.",
+     "check": "확인: 12/06 첫 소식 내용, 사전예약 일자, 현장 판매 시작일·가격"
+    },
+    {
+     "format": "현장 정리",
+     "corner": "followup",
+     "title": "세븐일레븐 헬로키티 케이크",
+     "angle": "소용량 프리미엄 케이크의 구성과 판매 방식을 세븐일레븐 공식 사진·보도자료 기준으로 정리합니다.",
+     "why": "23일 오프라인 판매에 들어가 매장에서 살 수 있는 시점입니다.",
+     "check": "확인: 보도자료상 구성·용량·정확한 가격, 공식 사진 사용 범위"
+    }
+   ],
+   "score": 5.5,
+   "preempt": null,
+   "made_at": "2026-12-27T00:36+09:00",
+   "expires": "2026-12-30T00:36+09:00"
   }
  ]
 }
