@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26 17:36 KST",
+ "generated_at": "2026-12-26 18:36 KST",
  "cards": [
   {
    "id": "4d952ed5",
@@ -377,6 +377,73 @@
    "preempt": null,
    "made_at": "2026-12-25T00:37+09:00",
    "expires": "2026-12-28T00:37+09:00"
+  },
+  {
+   "id": "a00bb009",
+   "key": "closing:마리떼:2026-12-27",
+   "kind": "closing",
+   "kind_label": "종료 임박",
+   "who": [
+    "마리떼"
+   ],
+   "origin": {
+    "head": "마리떼 · 2026-12-26~2026-12-27",
+    "url": "https://blog.naver.com/free_focus/224531666400",
+    "at": "2026-12-26",
+    "mult": null
+   },
+   "evidence": [
+    {
+     "from": "네이버 블로그",
+     "at": "2026-12-27",
+     "title": "1일 뒤 종료 · "
+    }
+   ],
+   "news": [
+    {
+     "title": "마리떼 프랑소와 저버, 日 후쿠오카서 두 번째 팝업…유토리와 파트너십",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111517",
+     "summary": "​​​​​​​첫 행사 흥행에 2년 만에 재개최…규슈 핵심 상권 공략 도쿄·나고야 등 출점 확대…레이어, 亞 유통망 확장 속도  프랑스 캐주얼 브랜드 '마리떼 프랑소와 저버(MARITHÉ FRANÇOIS GIRBAUD·이하 마리떼)'가...",
+     "date": "2026-12-24",
+     "kind": "news"
+    },
+    {
+     "title": "마리떼, 성수서 연말 팝업…전 상품 추가 10% 할인",
+     "link": "https://www.news1.kr/industry/distribution/6386894",
+     "summary": "마리떼 프랑소와 저버가 연말을 맞아 서울 성수 플래그십 스토어에서 마리떼 홀리데이 팝업(MARITHÉ HOLIDAY POP-UP)을 연다. 전 상품 추가 10% 할인과 가챠 이벤트도 함꼐 진행한다. 마리떼 프랑소와 저버는 이달 17일부터...",
+     "date": "2026-12-15",
+     "kind": "news"
+    },
+    {
+     "title": "마리떼 프랑소와 저버, 성수 플래그십서 연말 팝업 'MARITHÉ HOLIDAY POP-UP...",
+     "link": "https://kids.donga.com/news/articleView.html?idxno=170568",
+     "summary": "마리떼 프랑소와 저버(MARITHÉ FRANÇOIS GIRBAUD)가 연말 시즌을 맞아 12월 17일부터 27일까지 서울 성수동 마리떼 성수 플래그십 스토어에서 'MARITHÉ HOLIDAY POP-UP'을 진행한다. 이번 팝업은 연말 분위기와 선물을 주제로...",
+     "date": "2026-12-15",
+     "kind": "news"
+    }
+   ],
+   "plans": [
+    {
+     "format": "종료 임박 정리",
+     "corner": "followup",
+     "title": "마리떼 홀리데이 팝업, 마지막 주말",
+     "angle": "12월 27일에 끝나는 성수 플래그십 홀리데이 팝업을 기간·장소·추가 10% 할인·가챠 이벤트로 정리합니다.",
+     "why": "팝업이 12월 27일 일요일에 끝나서 이번 주말이 마지막입니다.",
+     "check": "확인: 입장 방법(예약·현장 대기), 운영 시간, 가챠 참여 조건"
+    },
+    {
+     "format": "그 후",
+     "corner": "followup",
+     "title": "마리떼, 후쿠오카 두 번째 팝업",
+     "angle": "후쿠오카 첫 팝업의 흥행, 2년 만의 재개최, 도쿄·나고야 등 출점 계획을 날짜순으로 잇습니다.",
+     "why": "12월 24일 후쿠오카 두 번째 팝업 소식이 나와 그 뒤 흐름을 묶기 좋습니다.",
+     "check": "확인: 첫 팝업 시기, 두 번째 팝업 날짜·장소, 출점 시기"
+    }
+   ],
+   "score": 7.0,
+   "preempt": null,
+   "made_at": "2026-12-26T18:36+09:00",
+   "expires": "2026-12-29T18:36+09:00"
   },
   {
    "id": "291ebb98",
