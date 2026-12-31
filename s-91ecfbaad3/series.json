@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-31T11:40+09:00",
+ "at": "2026-12-31T17:40+09:00",
  "items": [
   {
    "key": "moment",
@@ -23,8 +23,10 @@
    "tag": "#SENE그룩얼마",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "크러쉬 · 샤넬 기사 · “새 샤넬백보다 이게 더 갖고 싶어요”…빈티지로 눈 돌리는 소비자들 "
+   ]
   },
   {
    "key": "mvspot",
@@ -35,8 +37,10 @@
    "tag": "#SENE성지순례",
    "done": 0,
    "next_no": 1,
-   "due": false,
-   "chips": []
+   "due": true,
+   "chips": [
+    "젠데이아 기사 · 로 로치가 밝힌 젠데이아와의 협업 비하인드 @glowupmag ·"
+   ]
   },
   {
    "key": "fave",
